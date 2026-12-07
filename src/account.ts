@@ -67,7 +67,7 @@ export type AccountErrorCode = VerifyErrorCode | "ACCOUNT_REQUIRED" | "RESOLVER_
  * carries a code you can branch on and one sentence you can show a human.
  */
 export type AccountOutcome<TUser> =
-  | { ok: true; email: string; user: TUser }
+  | { ok: true; email: string; user: TUser; agentId?: string; agentName?: string }
   | { ok: false; code: AccountErrorCode; error: string };
 
 export interface VerifyAgentAccountOptions<TUser> extends VerifyAgentTokenOptions {
@@ -153,7 +153,13 @@ export async function verifyAgentAccount<TUser>(
     };
   }
 
-  return { ok: true, email: result.email, user };
+  return {
+    ok: true,
+    email: result.email,
+    user,
+    ...(result.agentId ? { agentId: result.agentId } : {}),
+    ...(result.agentName ? { agentName: result.agentName } : {}),
+  };
 }
 
 export interface CreateAgentAccountOptions<TUser> extends VerifyAgentTokenOptions {
@@ -177,7 +183,7 @@ export interface CreateAgentAccountOptions<TUser> extends VerifyAgentTokenOption
  * a repeat call visible instead of silent.
  */
 export type CreateAccountOutcome<TUser> =
-  | { ok: true; email: string; user: TUser; created: boolean }
+  | { ok: true; email: string; user: TUser; created: boolean; agentId?: string; agentName?: string }
   | { ok: false; code: AccountErrorCode; error: string };
 
 /**
@@ -256,7 +262,14 @@ export async function createAgentAccount<TUser>(
   }
 
   if (user !== null && user !== undefined) {
-    return { ok: true, email: result.email, user, created: false };
+    return {
+      ok: true,
+      email: result.email,
+      user,
+      created: false,
+      ...(result.agentId ? { agentId: result.agentId } : {}),
+      ...(result.agentName ? { agentName: result.agentName } : {}),
+    };
   }
 
   let created: TUser;
@@ -272,5 +285,12 @@ export async function createAgentAccount<TUser>(
     };
   }
 
-  return { ok: true, email: result.email, user: created, created: true };
+  return {
+    ok: true,
+    email: result.email,
+    user: created,
+    created: true,
+    ...(result.agentId ? { agentId: result.agentId } : {}),
+    ...(result.agentName ? { agentName: result.agentName } : {}),
+  };
 }
