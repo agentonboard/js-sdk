@@ -69,6 +69,10 @@ export type VerifyAgentTokenResult =
       readonly sub: string;
       /** @deprecated Alias for `sub`. Contains the subject claim (verified email); use `sub` or `email` instead. */
       readonly userId?: string;
+      /** Immutable AI Agent ID when present on the token. Use this (not `agentName`) for per-agent permissions. */
+      readonly agentId?: string;
+      /** Display-only AI Agent label when present on the token. */
+      readonly agentName?: string;
       readonly expiresAt: number;
       readonly jti: string;
       readonly audience: string;
@@ -221,12 +225,20 @@ export async function verifyAgentToken(
     const sub = typeof payload.sub === "string" ? payload.sub : email;
     const expiresAt = typeof payload.exp === "number" ? payload.exp : 0;
     const jti = typeof payload.jti === "string" ? payload.jti : "";
+    const agentId =
+      typeof payload.agent_id === "string" && payload.agent_id ? payload.agent_id : undefined;
+    const agentName =
+      typeof payload.agent_name === "string" && payload.agent_name
+        ? payload.agent_name
+        : undefined;
 
     return {
       ok: true,
       email,
       sub,
       userId: sub,
+      ...(agentId ? { agentId } : {}),
+      ...(agentName ? { agentName } : {}),
       expiresAt,
       jti,
       audience: normalizedAudience,
