@@ -45,12 +45,14 @@
   },
   "files": [
     "dist",
+    "docs",
     "tests/fixtures/agent-token-v1.json"
   ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
-    "test": "pnpm test:vectors && pnpm test:types && pnpm test:dist",
+    "test": "pnpm test:vectors && pnpm test:types && pnpm test:dist && pnpm test:docs",
+    "test:docs": "node scripts/test-docs.mjs",
     "test:vectors": "node scripts/verify-sdk-vectors.mjs",
     "test:vectors:bun": "node scripts/test-vectors-bun.mjs",
     "test:types": "node scripts/test-types.mjs",
@@ -60,6 +62,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
+    "github-slugger": "^2.0.0",
+    "markdown-it": "^15.0.3",
     "tsup": "^8.4.0",
     "typescript": "^5.8.0"
   },

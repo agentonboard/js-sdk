@@ -50,3 +50,6 @@ jobs:
 
       - name: Verify dist runtime contract
         run: pnpm test:dist
+
+      - name: Verify installed documentation
+        run: pnpm test:docs
