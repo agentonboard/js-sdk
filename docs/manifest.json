@@ -1,0 +1,177 @@
+{
+  "formatVersion": 1,
+  "generator": "scripts/sync-sdk-docs.mjs@2",
+  "tag": "v0.3.30",
+  "releaseUrl": "https://github.com/atpaawej/agentonboard/releases/tag/v0.3.30",
+  "associatedSourceCommit": "b66705952d4771a2bfbe59a96738ea9ae3cc388c",
+  "deployment": {
+    "id": 8448336985,
+    "sha": "b66705952d4771a2bfbe59a96738ea9ae3cc388c",
+    "environment": "staging - apps/docs",
+    "url": "https://docs.agentonboard.xyz",
+    "statusId": 24475793340
+  },
+  "provenance": "release-and-github-deployment-record",
+  "caveat": "GitHub describes this as a staging/preview deployment. Matching records before/after download do not independently prove the live site's source or exclude a deployment race. These are reviewed hosted exports associated with this release, not reproducible exports proven to originate from its commit.",
+  "retrievedAt": "2026-12-11T00:45:43.007Z",
+  "sources": {
+    "overview.md": {
+      "url": "https://docs.agentonboard.xyz/index.md",
+      "sha256": "e5894a9c90863775be8011e003ab988793383eddd73373398a21a25ad2285ff1"
+    },
+    "quickstart.md": {
+      "url": "https://docs.agentonboard.xyz/quickstart.md",
+      "sha256": "5acdf7876c4c25f80e287a85a094a16ed6beb87681edddf2e568b8ed82894333"
+    },
+    "architecture.md": {
+      "url": "https://docs.agentonboard.xyz/architecture.md",
+      "sha256": "26b3ab003dc4d7a2ca10abf35194bb270e1afeae301feeba1d897209bfdc3fde"
+    },
+    "verify.md": {
+      "url": "https://docs.agentonboard.xyz/verify.md",
+      "sha256": "9cd871dbbdd306d07b79acfe07c454cdfc13f486c362de4a83e349211d70379b"
+    },
+    "accounts.md": {
+      "url": "https://docs.agentonboard.xyz/accounts.md",
+      "sha256": "40b5a683ae37afb327952cdbf553a71e4bd1a67a26b0c3c99f18658a7b9b339a"
+    },
+    "auth-md.md": {
+      "url": "https://docs.agentonboard.xyz/auth-md.md",
+      "sha256": "172d70ffe08e542cc3f5bfe833885439062e9ee0d68f7a4d63683223b2bd884e"
+    },
+    "errors.md": {
+      "url": "https://docs.agentonboard.xyz/errors.md",
+      "sha256": "00510623baf82e75a17a7cde626cf47b8a4e4b74fd5c2d8777b0d2396b575911"
+    },
+    "security.md": {
+      "url": "https://docs.agentonboard.xyz/security.md",
+      "sha256": "04467c9d3012cc16b036b46a88b8038ac564c812965042b0e402a29af41f60b5"
+    },
+    "testing-and-production.md": {
+      "url": "https://docs.agentonboard.xyz/testing-and-production.md",
+      "sha256": "f1ea0fe19fa29d724fac951d3b74b0b6f1a0d265f0552c4a78270435c421f0ad"
+    },
+    "frameworks.md": {
+      "url": "https://docs.agentonboard.xyz/frameworks.md",
+      "sha256": "e7b7eec83d93cf91c22e384ee7c0d303431d7e27be28c50d25dcbc8058b0d195"
+    },
+    "nextjs.md": {
+      "url": "https://docs.agentonboard.xyz/nextjs.md",
+      "sha256": "77e9da9f2e541f6a1499e212b1002ec13c52eeb628a603875b922d9aacf5d8cc"
+    },
+    "express.md": {
+      "url": "https://docs.agentonboard.xyz/express.md",
+      "sha256": "6215f3fc91e4548335153df080c23bb77de88b0243ce455a448bd4b463c4ac36"
+    },
+    "hono.md": {
+      "url": "https://docs.agentonboard.xyz/hono.md",
+      "sha256": "ab188c2cb34940cd2c5f2ccd79514de1d68fe08d89722e0c78d53ef27f5ee33a"
+    },
+    "fastapi.md": {
+      "url": "https://docs.agentonboard.xyz/fastapi.md",
+      "sha256": "fb75803c95e344c37beb4e92561305ff214509efae103a0e3b7de6e68e299cbd"
+    },
+    "django.md": {
+      "url": "https://docs.agentonboard.xyz/django.md",
+      "sha256": "0b95a7b5e4d165f5495aa4ab255de24211565f6e95306cb3f9fae25835356db0"
+    },
+    "flask.md": {
+      "url": "https://docs.agentonboard.xyz/flask.md",
+      "sha256": "de1b8297a1d350e99e461e191b3a194eac302dcb45be2532ac13fa88a488dc45"
+    },
+    "clerk.md": {
+      "url": "https://docs.agentonboard.xyz/clerk.md",
+      "sha256": "4e7a7fcdb264688cf5ca7e2f923d2bb5c103e1c039e2319b7a9b7f7a543c49e0"
+    },
+    "supabase.md": {
+      "url": "https://docs.agentonboard.xyz/supabase.md",
+      "sha256": "6bea84f0f63b38708858558271925ce1111b5621cc98595a2cb0a91ea2f31dd4"
+    },
+    "better-auth.md": {
+      "url": "https://docs.agentonboard.xyz/better-auth.md",
+      "sha256": "d4651ab093991868f0f6c57073b4340c6c4d32060c578d4833ff2438817ef8a5"
+    },
+    "auth-js.md": {
+      "url": "https://docs.agentonboard.xyz/auth-js.md",
+      "sha256": "7c39cc4e8ead3f295d18ec1aa996e54c4c295c0858ddb424a85008e5932ec86a"
+    },
+    "users/connect-agent.md": {
+      "url": "https://docs.agentonboard.xyz/users/connect-agent.md",
+      "sha256": "2105ed42408d2a949abd1263f5283990a34228151f9b7dd8f60cad24eec8f59e"
+    },
+    "users/mcp-clients.md": {
+      "url": "https://docs.agentonboard.xyz/users/mcp-clients.md",
+      "sha256": "a1baef11c815694304360ebd1e2108a0364dd3262aaa6b1449d16c8f8ecf62f8"
+    },
+    "users/api-keys.md": {
+      "url": "https://docs.agentonboard.xyz/users/api-keys.md",
+      "sha256": "3a3a0196fa05835e8a116d3b398086b5bfe64524b4b9467d570c487977761eed"
+    },
+    "users/domain-controls.md": {
+      "url": "https://docs.agentonboard.xyz/users/domain-controls.md",
+      "sha256": "55596bc56de5324cddee84ea21a42cea27fb7d2f81f0de82da73c66fb04691fb"
+    },
+    "users/activity-alerts.md": {
+      "url": "https://docs.agentonboard.xyz/users/activity-alerts.md",
+      "sha256": "04bc20893f3a6affcd047b8822d4df1ffe7a8402ac4086ae3a685ef300c93384"
+    },
+    "api/overview.md": {
+      "url": "https://docs.agentonboard.xyz/api/overview.md",
+      "sha256": "e5db2a62acbfb2e3d0cfb37724fd2670514873c930c8b448e069eae4a5ac3d7f"
+    },
+    "protocol-spec.md": {
+      "url": "https://docs.agentonboard.xyz/protocol-spec.md",
+      "sha256": "5dc814e598cd404030fc42cf81e067a1f6b6801b43064259e1ae472524b6d9d5"
+    },
+    "api/token-exchange.md": {
+      "url": "https://docs.agentonboard.xyz/api/token-exchange.md",
+      "sha256": "9f66631c17f258da84af5fd3f1d2b6a3c745d7f5da5d9b39432926fe83841eed"
+    },
+    "api/whoami.md": {
+      "url": "https://docs.agentonboard.xyz/api/whoami.md",
+      "sha256": "056b2605d8628d1e5c9c6a94ca751e6e4faddfe3741f938843e6012c6ff143a5"
+    },
+    "api/jwks.md": {
+      "url": "https://docs.agentonboard.xyz/api/jwks.md",
+      "sha256": "49e3505f7abb03a94d3bd3bb34e723a8c7bf3836744fb3b46bff29b68bef6cea"
+    },
+    "api/remote-mcp.md": {
+      "url": "https://docs.agentonboard.xyz/api/remote-mcp.md",
+      "sha256": "aa034226aaba2ecb5fe9d92f8b8e7e5a50139c6bf714c2195fc21a388d813099"
+    }
+  },
+  "files": {
+    "overview.md": "c6fd8617aac4b669875780a3431bf4c9afb5345a3436a21c31fa41fc3cb989f3",
+    "quickstart.md": "3522cf3019dd4cb6247cc2c1b02cbc6707d6b792d95f2c8960edc0fd4bf60a9c",
+    "architecture.md": "2bdf5b9b119fd400db6b6acea62c29f965ac4ccc8e97060dc4b07155c35cf0b2",
+    "verify.md": "4ae684ea4feb7122fc278275ff37bc6149abeb2055a2f809af060e7a6f5b8d09",
+    "accounts.md": "1f5c2e225a72e58b88e4580f54a99f03b592a93d11b3fad2ce172d4af3cb98fd",
+    "auth-md.md": "76169097bd7bb57ba9aeb8959980664588b7248efc7826c70b3e077302e63b72",
+    "errors.md": "fb698a1f6980adf10243eb445e2ece2d4f1b72f1ee9d5ba5fcb757dfb9edee48",
+    "security.md": "cabda1df1df2d75703aeece1720011ea5583174726408ad5cb2288c22dece3e9",
+    "testing-and-production.md": "2cc52a830787aac99f2a1edabd7dd31391550e6724a8f92fc4f283c343f8160c",
+    "frameworks.md": "7bec52714a8351ee72890e41dd8c57dedb7bc78726b22ae3ed35b7b51a4604a9",
+    "nextjs.md": "2f47ab061a705a776ee91f900440bcebd881a474ca767a8c30bd2f401660687c",
+    "express.md": "a9d0837f446c2540fe4ade8429532b9172e58d87ee2df5ac0f6e509c9177d098",
+    "hono.md": "5a438b77a5dd07dbeda5047337bf3a12f8b84eabe3c550fa9cb3f0b29b112588",
+    "fastapi.md": "e0a8e0c702f1e1551c8b5b89bc7ea5e11459b2f8514c6b7f8bebc317bf253f01",
+    "django.md": "9030e2c28c4cbfe3974f82668b36894505782d2f4a599050d2d8d509d1c6aded",
+    "flask.md": "168c47deaf1aff01b684e5385f33dfed693921ec3a11078bddb75472dc96df11",
+    "clerk.md": "79b946b76f96d65c16fa526edca1f23830670ac0ad97b6d860c0f54b48d089c8",
+    "supabase.md": "a5b82f9c29abd0422fc59b80af615d57cefe9bd7d02ca033b480926da0062deb",
+    "better-auth.md": "87f57142a8d7e68eca755c3e52e670419294944ad4d7aad1bd0334fd9a968300",
+    "auth-js.md": "7fceb3433148368de024fc7c1d8b74b9d7281e2d6cecd085867cb072cc8f2b87",
+    "users/connect-agent.md": "83a4b6f500d7af5e17e3a219111d78ab214f9700c16fcc7087e50229b5ebddaf",
+    "users/mcp-clients.md": "6e0419056f6d9112498c54a7a1ea2eb14dd1d996e6071141b056d42b5e262433",
+    "users/api-keys.md": "7d2d958fbbd3560669a0ba5bd72306ba1a1f7c5f0419b748e2f1cd94d92bb0ef",
+    "users/domain-controls.md": "80c0e1d2ad4d8867ca9e12f5542c1a1616ff8f89629287b5e11b283a90c996c8",
+    "users/activity-alerts.md": "e64121b20b4dd43ac783c77c6d85c1435696eab1e26d06813be10121200c86ed",
+    "api/overview.md": "88b7f91e27b9a09b7cd3094d709ce2dbd8a2dbbda7d14204004280663c8805f8",
+    "protocol-spec.md": "2a24aea371dd78b8d7be8cf62f05cd890915e043617063a22889cd0c68ab4e7c",
+    "api/token-exchange.md": "f29ac50c0f3db5c79e392bdc7f29e4f1e50d863e21d7599473ab750a84ad8cc1",
+    "api/whoami.md": "a52c9529fdf0e7a776c2895637bc13223dcea61ddc2f56cb2853a5ed4ce44b8e",
+    "api/jwks.md": "d36290ab8fcdae7e1dc6cf6f27695843d72884af2f5d639847c945d69354af1e",
+    "api/remote-mcp.md": "6d240eaa24c5a4bda3fe2b3b2a7735f6d66dd8d5a47f9961f18a7ac5164b6923",
+    "index.md": "c634021d6db373d3a300fc777186fa7727caf0c373266ee0cf3d6c91d95cd345"
+  }
+}

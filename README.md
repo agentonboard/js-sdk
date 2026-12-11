@@ -121,3 +121,19 @@ See [SECURITY.md](./SECURITY.md) for private vulnerability reporting.
 ## License
 
 [MIT](./LICENSE)
+
+## Offline documentation
+
+The installed package includes the AgentOnboard guides, protocol, and both SDKs'
+framework examples at `node_modules/@agentonboard/sdk/docs/index.md`.
+Start there before integrating; read the relevant framework guide and security page.
+No documentation download is required during build or installation.
+
+`docs/manifest.json` records the associated core release, deployment evidence,
+provenance limitations, and file hashes. The core release version is independent of
+this SDK's version. Some service links and links inside examples remain online-only.
+Dependency-local agent instructions are not automatically discovered by every tool.
+
+Maintainers: run `pnpm docs:sync --tag vX.Y.Z` from the sibling core repository,
+review compatibility and generated changes, then run `pnpm build && pnpm test:docs`.
+Do not edit generated pages by hand. See the core repo's `docs/agents/sdk-docs.md`.
